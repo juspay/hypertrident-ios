@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperTrident",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.1/HyperTrident.zip",
-            checksum: "a440b15456fa066dd341b1d8ddfbc6535aecb14358a38eb16ad2427b53134622"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.2/HyperTrident.zip",
+            checksum: "564ec1433d12d7b440ab86ad2eff44b60e6b5bf4314a295b727ae89b2b7ac380"
         ),
         .target(
             name: "HyperTridentDependencies",
